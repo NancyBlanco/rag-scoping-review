@@ -1,0 +1,11 @@
+# Entorno
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Datos locales (los artículos pueden tener derechos de autor)
+data/papers/*.pdf
+chroma_db/
+outputs/
